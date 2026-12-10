@@ -1,0 +1,284 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "be37bf94-9ec8-557e-8674-361a59f81a89")
+	(paper "A4")
+	(title_block
+		(title "Carrito SMD 2S (Carrito Don Julio)")
+		(date "2026-12-10")
+		(rev "A")
+		(company "Carrito Don Julio")
+		(comment 1 "Hoja raíz: 3 bloques")
+	)
+	(lib_symbols
+	)
+	(text "PRELIMINAR. Generado por generador/gen.py (no editar a mano)."
+		(exclude_from_sim no)
+		(at 59.69 34.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1946ef1e-7a9a-546f-a421-64e6c78bb9e4")
+	)
+	(text "Rieles: +BATT (tras fusible), VBAT_SW (encendido), VBUS, +5V (servo), +3V3, GND."
+		(exclude_from_sim no)
+		(at 59.69 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "476b9a36-3f55-56d9-8aef-59d4ecd31a50")
+	)
+	(text "Batería LiPo 2S (6.4-8.4 V). Señales entre hojas: etiquetas globales."
+		(exclude_from_sim no)
+		(at 59.69 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8da4c539-7d00-5571-9250-bd531b27d946")
+	)
+	(sheet
+		(at 59.69 95.25)
+		(size 76.2 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "07e7231c-f7d2-5400-b5e6-f9115a4749ae")
+		(property "Sheetname" "Control: ESP32-S3-WROOM-1, arranque, medición de batería"
+			(at 59.69 94.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03-control.kicad_sch"
+			(at 59.69 111.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "carrito_smd"
+				(path "/be37bf94-9ec8-557e-8674-361a59f81a89"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 161.29 95.25)
+		(size 76.2 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "60d23c18-f271-54a6-b2a6-32124cdfa5f0")
+		(property "Sheetname" "Motor DRV8874 (modo Sport) y servo de dirección"
+			(at 161.29 94.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04-motor.kicad_sch"
+			(at 161.29 111.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "carrito_smd"
+				(path "/be37bf94-9ec8-557e-8674-361a59f81a89"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 59.69 130.81)
+		(size 76.2 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "95f9c1d8-83cd-56f4-817d-c648138abe5a")
+		(property "Sheetname" "Luces: faros, traseras, Sport rojas y freno (2 x BTS723GW)"
+			(at 59.69 129.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05-luces.kicad_sch"
+			(at 59.69 147.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "carrito_smd"
+				(path "/be37bf94-9ec8-557e-8674-361a59f81a89"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 59.69 59.69)
+		(size 76.2 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a6921e99-3061-535b-b503-f11b22075c88")
+		(property "Sheetname" "Potencia: batería 2S, encendido, reguladores 5 V y 3.3 V"
+			(at 59.69 58.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01-potencia.kicad_sch"
+			(at 59.69 76.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "carrito_smd"
+				(path "/be37bf94-9ec8-557e-8674-361a59f81a89"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 161.29 59.69)
+		(size 76.2 15.24)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "b0a8c92a-1e0d-5353-8313-b374369b865f")
+		(property "Sheetname" "Cargador 2S BQ25887 y USB-C"
+			(at 161.29 58.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02-cargador.kicad_sch"
+			(at 161.29 76.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "carrito_smd"
+				(path "/be37bf94-9ec8-557e-8674-361a59f81a89"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "carrito_smd_func")(type "KiCad")(uri "${KIPRJMOD}/libraries/carrito_smd_func.kicad_sym")(options "")(descr "Functional symbols written by schlib"))
+)
