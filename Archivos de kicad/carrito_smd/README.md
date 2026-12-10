@@ -20,7 +20,9 @@ Proyecto KiCad 10 (abrir `proyecto/carrito_smd.kicad_pro`). Sustituye a las plac
 - PCB: 4 capas (F.Cu señales + GND, In1 plano GND, In2 señales + VBAT_SW, B.Cu señales + GND),
   componentes solo arriba. DRC **0 errores**, paridad esquemático-PCB 0.
 - **Falta**: 5 conexiones por rutear a mano (C8-U1 BTST, R6-U1 MID, I2C_SCL a U1,
-  MOT_nFAULT a U5, MOT_B U5-J4) y unir 10 islas de GND. Avisos de serigrafía sin limpiar.
+  MOT_nFAULT a U5, MOT_B U5-J4) y unir 11 islas de GND. Avisos de serigrafía sin limpiar.
+- Sin cosido de vías GND en rejilla (quitado a pedido); los vertidos GND de F.Cu/B.Cu se unen
+  al plano In1 por los pads y pocas vías.
 - Verificar en el visor 3D la orientación del XT30, del USB-C y del interruptor SW1.
 - Limitación conocida: el BTS723GW necesita Vbb >= 7.0 V; con la 2S casi vacía las luces
   pueden apagarse.
