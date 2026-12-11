@@ -15,7 +15,7 @@ Proyecto KiCad 10 (abrir `proyecto/carrito_smd.kicad_pro`). Sustituye a las plac
 - Piezas del profesor: AP63203WU, APH0630T4R7M, MBRA340T, 1N5819HW, SMF24CA, SMF3.3,
   BTS723GW, ESD5Z3.3T.
 
-## Estado (2026-12-10)
+## Estado (2026-12-11)
 - Esquemático: 5 hojas, ERC 0 errores. PDF en `documentacion/`.
 - PCB: 4 capas (F.Cu señales + GND, In1 plano GND, In2 señales + VBAT_SW, B.Cu señales + GND),
   componentes solo arriba. **100 % ruteada**: DRC 0 errores, 0 sin conectar, paridad 0.
@@ -24,8 +24,14 @@ Proyecto KiCad 10 (abrir `proyecto/carrito_smd.kicad_pro`). Sustituye a las plac
 - Ruteo limpiado: las pistas de potencia se ensancharon dejando 0.3 mm de aire donde cabía,
   y se quitaron los estrechamientos (MOT_A/B >= 0.3 mm, VBAT_SW >= 0.3 mm, +5V a 0.5 mm).
   Siguen algo finos tramos de VBUS y +BATT junto al cargador por falta de espacio.
-- Quedan 117 avisos de serigrafía (texto sobre cobre o solapado), sin limpiar todavía.
-- Verificar en el visor 3D la orientación del XT30, del USB-C y del interruptor SW1.
+- Serigrafía limpia: 36 referencias recolocadas; 14 ocultas en la zona más densa (siguen en F.Fab).
+  Solo quedan 7 avisos `silk_edge_clearance`: el contorno de los conectores que llegan al borde
+  (XT30, USB-C, ESP32, JST balanceo); es lo esperado, el fabricante recorta esa serigrafía.
+- Corregida la polaridad marcada del XT30 (J1): "+" junto al pin 1 (BATT_RAW), "-" junto al pin 2 (GND).
+- Revisión 3D/mecánica: XT30 con la boca hacia el borde izquierdo, USB-C con la boca en el borde
+  izquierdo (0.5 mm hacia dentro), palanca de SW1 sobresaliendo del borde inferior.
+  KiCad no trae modelo 3D del XT30PW-M, del USB-C HRO TYPE-C-31-M-12 ni del JST-VH (J4): en el 3D
+  se ven sin cuerpo. **Comprobar con la pieza física** que el pin 1 del XT30 es el "+".
 - Limitación conocida: el BTS723GW necesita Vbb >= 7.0 V; con la 2S casi vacía las luces
   pueden apagarse.
 
