@@ -18,14 +18,16 @@ Proyecto KiCad 10 (abrir `proyecto/carrito_smd.kicad_pro`). Sustituye a las plac
 ## Estado (2026-12-10)
 - Esquemático: 5 hojas, ERC 0 errores. PDF en `documentacion/`.
 - PCB: 4 capas (F.Cu señales + GND, In1 plano GND, In2 señales + VBAT_SW, B.Cu señales + GND),
-  componentes solo arriba. DRC **0 errores**, paridad esquemático-PCB 0.
-- **Falta**: 5 conexiones por rutear a mano (C8-U1 BTST, R6-U1 MID, I2C_SCL a U1,
-  MOT_nFAULT a U5, MOT_B U5-J4) y unir 11 islas de GND. Avisos de serigrafía sin limpiar.
-- Sin cosido de vías GND en rejilla (quitado a pedido); los vertidos GND de F.Cu/B.Cu se unen
-  al plano In1 por los pads y pocas vías.
+  componentes solo arriba. **100 % ruteada**: DRC 0 errores, 0 sin conectar, paridad 0.
+- Reglas: separación 0.2 mm en todas las clases, pista mín. 0.1 mm (solo en la bomba de carga
+  de U5), vías de señal 0.4/0.2 mm y de potencia 0.8/0.4 mm (aptas JLCPCB 4 capas).
+- Ruteo limpiado: las pistas de potencia se ensancharon dejando 0.3 mm de aire donde cabía,
+  y se quitaron los estrechamientos (MOT_A/B >= 0.3 mm, VBAT_SW >= 0.3 mm, +5V a 0.5 mm).
+  Siguen algo finos tramos de VBUS y +BATT junto al cargador por falta de espacio.
+- Quedan 117 avisos de serigrafía (texto sobre cobre o solapado), sin limpiar todavía.
 - Verificar en el visor 3D la orientación del XT30, del USB-C y del interruptor SW1.
 - Limitación conocida: el BTS723GW necesita Vbb >= 7.0 V; con la 2S casi vacía las luces
   pueden apagarse.
 
 ## Fabricación
-`fabricacion_PRELIMINAR/` — **NO FABRICAR**: la placa aún no está terminada ni revisada.
+`fabricacion_PRELIMINAR/` — **NO FABRICAR**: la placa está ruteada pero falta la revisión técnica y tu aprobación.
