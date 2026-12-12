@@ -1,4 +1,4 @@
-# Carrito SMD (Carrito Don Julio, versión 2S) — PRELIMINAR
+# Carrito SMD (Carrito Don Julio, versión 2S) — APROBADO PARA FABRICAR
 
 Proyecto KiCad 10 (abrir `proyecto/carrito_smd.kicad_pro`). Sustituye a las placas rev D / rev E.
 
@@ -15,7 +15,7 @@ Proyecto KiCad 10 (abrir `proyecto/carrito_smd.kicad_pro`). Sustituye a las plac
 - Piezas del profesor: AP63203WU, APH0630T4R7M, MBRA340T, 1N5819HW, SMF24CA, SMF3.3,
   BTS723GW, ESD5Z3.3T.
 
-## Estado (2026-12-11)
+## Estado (2026-12-12)
 - Esquemático: 5 hojas, ERC 0 errores. PDF en `documentacion/`.
 - PCB: 4 capas (F.Cu señales + GND, In1 plano GND, In2 señales + VBAT_SW, B.Cu señales + GND),
   componentes solo arriba. **100 % ruteada**: DRC 0 errores, 0 sin conectar, paridad 0.
@@ -36,4 +36,8 @@ Proyecto KiCad 10 (abrir `proyecto/carrito_smd.kicad_pro`). Sustituye a las plac
   pueden apagarse.
 
 ## Fabricación
-`fabricacion_PRELIMINAR/` — **NO FABRICAR**: la placa está ruteada pero falta la revisión técnica y tu aprobación.
+`fabricacion/carrito_smd_gerbers.zip` — gerbers + taladros, **aprobado para fabricar el 2026-12-12**
+(DRC 0 errores, 0 sin conectar, paridad 0; ERC 0 errores).
+- Pedir: 4 capas, 1.6 mm, 97.5 x 92 mm. Vías de 0.2 mm de taladro y pista mínima 0.1 mm (bomba de
+  carga de U5): dentro de lo que admite JLCPCB en 4 capas.
+- Antes de soldar: confirmar con la pieza física que el pin 1 del XT30 (J1) es el "+".
